@@ -1,75 +1,69 @@
-![Header](./github-header-image.png)
+![Cabecera](./github-header-image.png)
 
-# Hi! 👋
+**Desarrolladora Full-Stack**
 
-## About me
+## Sobre mí
 
-Technically I am an **engineer**, but a few years ago I discovered that the world of **programming is much more interesting to me.**
+Soy **ingeniera** de formación, pero hace unos años descubrí que lo que de verdad me apasiona es la **programación**.
 
-I did a frontend bootcamp when I didn't know anything about programming where I saw the essentials, ![Static Badge](https://img.shields.io/badge/HTML5-black?logo=HTML5), ![Static Badge](https://img.shields.io/badge/CSS3-black?logo=css3) and ![Static Badge](https://img.shields.io/badge/JavaScript-black?logo=javascript) in addition to ![Static Badge](https://img.shields.io/badge/Git-black?logo=git), ![Static Badge](https://img.shields.io/badge/NPM-black?logo=npm) and other things. In the bootcamp my group and I did a project where we tested our skills using ![Static Badge](https://img.shields.io/badge/Vue-black?logo=vue.js), ![Static Badge](https://img.shields.io/badge/Firebase-black?logo=firebase), ![Static Badge](https://img.shields.io/badge/Sass-black?logo=sass) and ![Static Badge](https://img.shields.io/badge/Netlify-black?logo=netlify), while developing teamwork and working through the agile methodology. After that, I have been studying more tools from the frontend world, like ![Static Badge](https://img.shields.io/badge/React-black?logo=react) and ![Static Badge](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss).
+Empecé en el mundo del desarrollo con un bootcamp de frontend, donde aprendí lo esencial de HTML, CSS y JavaScript, además de Git y NPM. Allí, junto a mi equipo, construimos un proyecto con Vue, Firebase, Sass y Netlify, practicando el trabajo en equipo y la metodología ágil. Desde entonces no he dejado de aprender herramientas del mundo frontend, como React y Tailwind.
 
-Nowadays, I have been working for over a year as a programmer in a consulting company, facing new challenges every day and continuously learning. In my role, I work with different programming languages and technologies, collaborate in professional environments, and take part in deployment and production release processes, gaining a solid understanding of how projects move from development to production.
+Desde hace más de un año trabajo como programadora en una consultora, enfrentándome a nuevos retos cada día. En mi puesto trabajo con distintos lenguajes y tecnologías, colaboro en equipos profesionales y participo en despliegues y puestas en producción, entendiendo bien cómo un proyecto pasa del desarrollo a producción.
 
-Alongside my professional work, I keep practicing and experimenting by developing personal projects, which I usually upload to my personal website, [irenealcainealvarez.es](https://irenealcainealvarez.es/). I really enjoy working with ![Static Badge](https://img.shields.io/badge/React-black?logo=react) and continuing to expand my skills while building and refining my portfolio.
+Paralelamente, sigo practicando y experimentando con proyectos personales, que publico en mi web [irenealcainealvarez.es](https://irenealcainealvarez.es/). Disfruto especialmente trabajando con React mientras amplío mis habilidades y construyo mi portafolio.
 
-Ask me anything! -> <a href="mailto:irenealcainealvarez@gmail.com" target="_blank"><img src="https://img.shields.io/badge/gmail-db4a39?style=flag&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/irenealcaine/" target="_blank"><img src="https://img.shields.io/badge/Linkedin-1DA1F2?style=flag&logo=linkedin&logoColor=white"></a>
+## Contacto
 
+<a href="mailto:irenealcainealvarez@gmail.com"><img src="https://img.shields.io/badge/Gmail-black?logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/irenealcaine/"><img src="https://img.shields.io/badge/LinkedIn-black?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://irenealcainealvarez.es/"><img src="https://img.shields.io/badge/Portafolio-black" alt="Portafolio" /></a>
 
-## Tech stack
+## Stack tecnológico
 
 **Frontend**
+
 ![React](https://img.shields.io/badge/React-black?logo=react)
 ![JavaScript](https://img.shields.io/badge/JavaScript-black?logo=javascript)
 ![HTML5](https://img.shields.io/badge/HTML5-black?logo=HTML5)
 ![CSS3](https://img.shields.io/badge/CSS3-black?logo=css3)
 ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss)
+![Vue](https://img.shields.io/badge/Vue-black?logo=vue.js)
+![Sass](https://img.shields.io/badge/Sass-black?logo=sass)
 
-**Backend & DB**
+**Backend y bases de datos**
+
 ![Firebase](https://img.shields.io/badge/Firebase-black?logo=firebase)
 ![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase)
 ![Node.js](https://img.shields.io/badge/Node.js-black?logo=node.js)
 
-**Tools & Platforms**
+**Herramientas y plataformas**
+
 ![Git](https://img.shields.io/badge/Git-black?logo=git)
 ![Vite](https://img.shields.io/badge/Vite-black?logo=vite)
 ![Netlify](https://img.shields.io/badge/Netlify-black?logo=netlify)
 ![NPM](https://img.shields.io/badge/NPM-black?logo=npm)
 
+## Proyectos destacados
 
-## Featured projects
+| Proyecto | Descripción | Tecnologías |
+|----------|-------------|-------------|
+| [API de Jurassic World Evolution 3](https://github.com/irenealcaine/jwe3-api) | API RESTful con datos de 113 dinosaurios del videojuego Jurassic World Evolution 3, con documentación interactiva. [Demo](https://jwe3-api.up.railway.app/) | ![Node.js](https://img.shields.io/badge/Node.js-black?logo=node.js) |
+| [Recursos para devs](https://github.com/irenealcaine/dev-resources-app) | Directorio curado de herramientas, frameworks y referencias para desarrolladores, con búsqueda y filtrado por categorías. [Demo](https://dev-resources-irene.netlify.app) | ![React](https://img.shields.io/badge/React-black?logo=react) ![HeroUI](https://img.shields.io/badge/HeroUI-black) ![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase) |
+| [CV Builder](https://github.com/irenealcaine/cv-app) | Crea currículums profesionales por secciones, con vista previa limpia y exportación a PDF. [Demo](https://curriculum-vitae-builder-cv.netlify.app/) | ![Vue](https://img.shields.io/badge/Vue-black?logo=vue.js) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) |
+| [Clon de netflix](https://github.com/irenealcaine/netfliclon) | Web estilo Netflix con la API de TMDB y Firebase: películas, series, búsqueda, filtros y páginas de detalle con reparto y tráileres. [Demo](https://netfliclon-irene.netlify.app/) | ![React](https://img.shields.io/badge/React-black?logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) ![Firebase](https://img.shields.io/badge/Firebase-black?logo=firebase) |
+| [Mascota virtual de GitHub](https://github.com/irenealcaine/gitagotchi) | Un tamagotchi que evoluciona según tu actividad en GitHub: XP, niveles, logros y rachas. [Demo](https://gitagotchi.netlify.app/) | ![React](https://img.shields.io/badge/React-black?logo=react) |
+| [El rincón de no pensar](https://github.com/irenealcaine/el-rincon-de-no-pensar) | Colección de pequeños proyectos, componentes y juegos hechos con React y Tailwind. [Demo](https://elrincondenopensar.netlify.app/) | ![React](https://img.shields.io/badge/React-black?logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) |
+| [Plantilla](https://github.com/irenealcaine/template-navbar) | Plantilla de componentes React con Vite lista para clonar: biblioteca de componentes, tema claro/oscuro y paletas de colores. [Demo](https://template-irene.netlify.app/) | ![React](https://img.shields.io/badge/React-black?logo=react) |
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [Netfliclon](https://github.com/irenealcaine/netfliclon) | Netflix clone using TMDB API. Movie details, actor profiles, and recommendations. | ![React](https://img.shields.io/badge/React-black?logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) ![Firebase](https://img.shields.io/badge/Firebase-black?logo=firebase) |
-| [Todododo](https://github.com/irenealcaine/todododo) | Task management app with categories, colors, and cloud sync. | ![React](https://img.shields.io/badge/React-black?logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) ![Firebase](https://img.shields.io/badge/Firebase-black?logo=firebase) |
-| [JWE3 API](https://github.com/irenealcaine/jwe3-api) | RESTful API with Jurassic World Evolution 3 dinosaur data. | ![Node.js](https://img.shields.io/badge/Node.js-black?logo=node.js) |
-| [Weather App](https://github.com/irenealcaine/eltiempo) | Weather forecast with 24h graphs and 7-day view using Open Meteo API. | ![React](https://img.shields.io/badge/React-black?logo=react) ![Tailwind](https://img.shields.io/badge/Tailwind-black?logo=tailwindcss) |
-| [Dev Resources](https://github.com/irenealcaine/dev-resources-app) | Curated collection of web dev resources with search and categories. | ![React](https://img.shields.io/badge/React-black?logo=react) ![Supabase](https://img.shields.io/badge/Supabase-black?logo=supabase) |
+Más proyectos en [irenealcainealvarez.es](https://irenealcainealvarez.es/portfolio)
 
-More projects at [irenealcainealvarez.es](https://irenealcainealvarez.es/portfolio)
-
-
-## Github stats
-
-<p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=irenealcaine&show_icons=true&theme=midnight-purple" width="450" alt="GitHub stats" />
-  </a>
-</p>
+## Estadísticas de GitHub
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irenealcaine&layout=compact&theme=midnight-purple" width="450" alt="Top Langs" />
+    <img src="https://github-readme-stats.vercel.app/api?username=irenealcaine&show_icons=true&theme=midnight-purple" width="450" alt="Estadísticas de GitHub" />
   </a>
-</p>
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=irenealcaine&theme=midnight-purple" width="450" alt="GitHub Streak" />
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irenealcaine&layout=compact&theme=midnight-purple" width="450" alt="Lenguajes más usados" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=irenealcaine&color=blueviolet" alt="Profile views" />
 </p>
