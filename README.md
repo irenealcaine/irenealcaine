@@ -61,9 +61,9 @@ Más proyectos en [irenealcainealvarez.es](https://irenealcainealvarez.es/portfo
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=irenealcaine&show_icons=true&theme=midnight-purple" width="450" alt="Estadísticas de GitHub" />
+    <img src="https://github-stats-extended.vercel.app/api?username=irenealcaine&show_icons=true&theme=midnight-purple" width="450" alt="Estadísticas de GitHub" />
   </a>
   <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=irenealcaine&layout=compact&theme=midnight-purple" width="450" alt="Lenguajes más usados" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=irenealcaine&layout=compact&theme=midnight-purple" width="450" alt="Lenguajes más usados" />
   </a>
 </p>
