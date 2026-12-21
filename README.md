@@ -24,7 +24,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
 
 ### Frontend
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/React-5B21B6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
   <img src="https://img.shields.io/badge/JavaScript-5B21B6?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-5B21B6?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
@@ -36,7 +36,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
 
 ### Backend y bases de datos
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Firebase-5B21B6?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
   <img src="https://img.shields.io/badge/Supabase-5B21B6?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
   <img src="https://img.shields.io/badge/Node.js-5B21B6?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
@@ -44,7 +44,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
 
 ### Herramientas y plataformas
 
-<p align="center">
+<p align="left">
   <img src="https://img.shields.io/badge/Git-5B21B6?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Vite-5B21B6?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
   <img src="https://img.shields.io/badge/Netlify-5B21B6?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
