@@ -10,7 +10,7 @@
   <a href="https://irenealcainealvarez.es/"><img src="https://img.shields.io/badge/Portafolio-5B21B6?style=for-the-badge" alt="Portafolio" /></a>
 </p>
 
-<h2 align="center">Sobre mí</h2>
+## Sobre mí
 
 De formación soy **ingeniera**, pero hace unos años me di cuenta de que lo que de verdad me mola es la **programación**. Así que aquí ando, metida de lleno.
 
@@ -20,9 +20,9 @@ Llevo ya más de un año trabajando como programadora en una consultora, y cada 
 
 En mi tiempo libre sigo trasteando y experimentando con proyectos personales, que suelo subir a mi web [irenealcainealvarez.es](https://irenealcainealvarez.es/). Me encanta trabajar con React mientras sigo ampliando habilidades y le doy forma a mi portafolio.
 
-<h2 align="center">Stack tecnológico</h2>
+## Stack tecnológico
 
-<h3 align="center">Frontend</h3>
+### Frontend
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-5B21B6?style=for-the-badge&logo=react&logoColor=white" alt="React" />
@@ -34,7 +34,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
   <img src="https://img.shields.io/badge/Sass-5B21B6?style=for-the-badge&logo=sass&logoColor=white" alt="Sass" />
 </p>
 
-<h3 align="center">Backend y bases de datos</h3>
+### Backend y bases de datos
 
 <p align="center">
   <img src="https://img.shields.io/badge/Firebase-5B21B6?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
@@ -42,7 +42,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
   <img src="https://img.shields.io/badge/Node.js-5B21B6?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
 
-<h3 align="center">Herramientas y plataformas</h3>
+### Herramientas y plataformas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Git-5B21B6?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -51,7 +51,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
   <img src="https://img.shields.io/badge/NPM-5B21B6?style=for-the-badge&logo=npm&logoColor=white" alt="NPM" />
 </p>
 
-<h2 align="center">Proyectos destacados</h2>
+## Proyectos destacados
 
 <div align="center">
 
@@ -71,7 +71,7 @@ En mi tiempo libre sigo trasteando y experimentando con proyectos personales, qu
   <a href="https://irenealcainealvarez.es/portfolio"><img src="https://img.shields.io/badge/Ver_todos_los_proyectos-5B21B6?style=for-the-badge" alt="Ver todos los proyectos" /></a>
 </p>
 
-<h2 align="center">Estadísticas de GitHub</h2>
+## Estadísticas de GitHub
 
 <p align="center">
   <a href="https://github.com/anuraghazra/github-readme-stats">
